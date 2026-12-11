@@ -1,7 +1,9 @@
 import { useState } from 'react';
 import { useCart } from '../context/CartContext';
 
-export default function ProductDetails({ product, onClose }) {
+export default function ProductDetails({ product, onClose }) {  // what does this fn do -  it displays the details of the product in a modal -
+  // and what does that mean - it take 'product' and 'onClose' as props and returns a modal -
+  // and what does that mean - it take 'product' and 'onClose' as props and returns a modal 
   const { addToCart } = useCart();
   const [added, setAdded] = useState(false);
   const [selectedImg, setSelectedImg] = useState(product?.thumbnail);
